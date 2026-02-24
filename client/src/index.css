@@ -1,0 +1,53 @@
+/* ========================= */
+/*        Global Reset       */
+/* ========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========================= */
+/*        Body Styling       */
+/* ========================= */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f9fa; /* Bootstrap Light Background */
+  color: #212529;
+  min-height: 100vh;
+}
+
+/* ========================= */
+/*         Root Fix          */
+/* ========================= */
+
+#root {
+  width: 100%;
+}
+
+/* ========================= */
+/*      Link Styling Fix     */
+/* ========================= */
+
+a {
+  text-decoration: none;
+}
+
+/* ========================= */
+/*     Heading Adjustments   */
+/* ========================= */
+
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 1rem;
+}
+
+/* ========================= */
+/*    Optional Container Gap */
+/* ========================= */
+
+main {
+  padding-top: 20px;
+}
+  
